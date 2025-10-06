@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Store Hours</h3>
+    <table border="3" style="background-color:burlywood;">
+        <tr align="center" style="background-color: chartreuse;">
+            <th width="100">Sunday</th>
+            <th width="100">Monday</th>
+            <th width="100">Tuesday</th>
+            <th width="100">Wednesday</th>
+            <th width="100">Thursday</th>
+            <th width="100">Friday</th>
+            <th width="100">Saturday</th>
+
+        </tr>
+        <tr align="center" style="background-color: chocolate;">
+            <td>Closed</td>
+            <td>9-5</td>
+            <td>9-5</td>
+            <td>9-5</td>
+            <td>9-5</td>
+            <td>9-5</td>
+            <td>10-2</td>
+
+        </tr>
+    </table>
+<br>
+
+
+        <button onclick="doSth()" style="font-size: 20px; 
+        background-color:bisque;
+        color:lightcoral;
+        border-radius: 25px;
+        ">Check me</button>
+        <br>
+        <p id="sayHi">Hello</p>
+<script>
+    function doSth(){
+        document.getElementById("sayHi").innerHTML = "Goodbye";
+    }
+</script>
+</body>
+</html>

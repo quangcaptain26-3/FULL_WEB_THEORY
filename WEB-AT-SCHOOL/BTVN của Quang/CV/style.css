@@ -1,0 +1,151 @@
+/* Basic Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+.cv-container {
+    width: 800px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header Section */
+.top-section {
+    background: #2c3e50;
+    color: white;
+    padding: 30px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.avatar {
+    width: 160px;
+    height: 160px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.header-info {
+    flex: 1;
+    max-width: calc(100% - 200px);
+    padding: 10px 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.name {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.title {
+    color: #ecf0f1;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 30px;
+    margin-top: 15px;
+    margin-left: auto;
+    max-width: 500px;
+    justify-items: end;
+}
+
+.contact p {
+    margin: 0;
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    font-size: 14px;
+    min-height: 36px;
+    width: 100%;
+    text-align: right;
+}
+
+.contact p:last-child,
+.contact p:nth-last-child(2):nth-child(odd) {
+    border-bottom: none;
+}
+
+.contact p i {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.1);
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+/* Main Content */
+.bottom-section {
+    display: flex;
+    padding: 20px 0;
+}
+
+.left-col, .right-col {
+    padding: 0 20px;
+    width: 50%;
+}
+
+.left-col {
+    background: #f9f9f9;
+}
+
+h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item h4 {
+    color: #2c3e50;
+    margin-bottom: 3px;
+}
+
+.date {
+    color: #666;
+    font-style: italic;
+    font-size: 14px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
