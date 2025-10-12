@@ -1,0 +1,137 @@
+body {
+  background-color: #f2f8f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.signup-box {
+  width: 400px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+}
+
+.header {
+  position: relative;
+  text-align: center;
+  padding: 25px 0;
+  border-bottom: 2px solid #e1e1e1;
+}
+
+.header-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.header h1 {
+  position: relative;
+  z-index: 1;
+  color: #1f5b66;
+  letter-spacing: 2px;
+  font-size: 26px;
+  margin: 0;
+}
+
+form {
+  position: relative;
+  padding: 20px 40px 120px;
+  box-sizing: border-box;
+}
+
+label {
+  display: block;
+  color: #444;
+  font-size: 14px;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.input-box {
+  position: relative;
+}
+
+.input-box .icon {
+  position: absolute;
+  left: 10px;
+  top: 8px;
+  width: 18px;
+  opacity: 0.7;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 8px 8px 8px 35px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.input-box input:focus {
+  border-color: #5cc3d4;
+}
+
+.btn {
+  position: relative;
+  width: 130px;
+  margin-top: 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 4px;
+  overflow: hidden;
+  padding: 0;
+  float: right;
+}
+
+.btn-bg {
+  width: 100%;
+  height: 40px;
+  object-fit: cover;
+  display: block;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: right;
+  font-size: 14px;
+  border-top: 1px solid #d9e0e1;
+  padding: 15px 20px;
+}
+
+.footer-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.footer p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+}
+
+.footer a {
+  color: #3aa5b3;
+  text-decoration: none;
+  font-weight: 600;
+  background-color: white;
+  padding: 4px 8px;
+  border-radius: 3px;
+  display: inline-block;
+}

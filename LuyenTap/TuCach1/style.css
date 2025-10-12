@@ -1,0 +1,93 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 13px;
+}
+
+.half {
+  width: 48%;
+}
+
+.showcase {
+  width: 770px;
+  height: 430px;
+}
+
+.header .title {
+  margin: auto;
+  color: white;
+}
+.header {
+  display: flex;
+  justify-content: flex-start;
+  width: 770px;
+  height: 40px;
+  border-bottom: 1px solid red;
+  background-color: #fcf3f3;
+}
+
+.title-box {
+  display: flex;
+  width: 215px;
+  height: 40px;
+  background-color: red;
+}
+
+.decoration {
+  display: inline-block;
+  border: 20px solid;
+  border-color: transparent transparent red red;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  width: 33%;
+  height: 190px;
+  border: 1px solid #ccc;
+}
+
+.card p {
+  color: #127894;
+  font-weight: bold;
+}
+
+.card ul {
+  padding-left: 7px;
+}
+
+.card ul li::marker {
+  margin-left: -10px;
+  color: red;
+}
+.actions {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 3px;
+}
+
+.actions button {
+  border: none;
+  margin: 2px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.actions button:first-child {
+  background-color: #48adc9;
+}
+
+.actions button:last-child {
+  background-color: #2d2d2d;
+}
+
+.card img {
+  width: 115px;
+  height: 150px;
+}
